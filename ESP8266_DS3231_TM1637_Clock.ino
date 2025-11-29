@@ -163,12 +163,12 @@ void loop()
       // Сформировать цифры HHMM
       
       uint8_t newDigits[4] = {
-                                  // (uint8_t)((t.hour / 10) % 10),
-                                  // (uint8_t)( t.hour % 10),
+                                  (uint8_t)((t.hour / 10) % 10),
+                                  (uint8_t)( t.hour % 10),
                                   (uint8_t)((t.minute / 10) % 10),
                                   (uint8_t)( t.minute % 10),
-                                  (uint8_t)((t.second / 10) % 10),
-                                  (uint8_t)( t.second % 10)
+                                  //(uint8_t)((t.second / 10) % 10),
+                                  //(uint8_t)( t.second % 10)
                                 };
 
       // Первый показ: просто вывести без анимации
